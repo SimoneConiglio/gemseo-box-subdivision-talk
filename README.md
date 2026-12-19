@@ -9,8 +9,21 @@
 
 # Box subdivision: talk material
 
-This folder holds the material of a talk on the box-subdivision outer
-approximation of gemseo-box-subdivision. It is not part of the package.
+This repository holds the material of a talk on the box-subdivision outer
+approximation of
+[gemseo-box-subdivision](https://github.com/SimoneConiglio/gemseo-box-subdivision).
+
+## Links
+
+| material | link |
+|----------|------|
+| Manuscript (PDF) | [main.pdf](https://github.com/SimoneConiglio/gemseo-box-subdivision-paper/blob/main/main.pdf) |
+| Online Resource 1 (PDF) | [supplement.pdf](https://github.com/SimoneConiglio/gemseo-box-subdivision-paper/blob/main/supplement.pdf) |
+| Slides of the talk (HTML) | [index.html](https://simoneconiglio.github.io/gemseo-box-subdivision-talk/presentation/index.html) |
+| The method on one slide (PowerPoint) | [one-pager.pptx](https://github.com/SimoneConiglio/gemseo-box-subdivision-talk/raw/main/presentation/one-pager.pptx) |
+| Narrated video (MP4, 27 min) | [box_subdivision.mp4](https://simoneconiglio.github.io/gemseo-box-subdivision-talk/video/box_subdivision.mp4) |
+| Code, documentation and experiments | [gemseo-box-subdivision](https://github.com/SimoneConiglio/gemseo-box-subdivision) |
+
 
 | path | contents |
 |------|----------|
@@ -21,8 +34,9 @@ approximation of gemseo-box-subdivision. It is not part of the package.
 
 ## Presenting
 
-Open `talk/presentation/index.html` in
-a browser; the slides need the `presentation/media/` folder beside them.
+Open the [slides online](https://simoneconiglio.github.io/gemseo-box-subdivision-talk/presentation/index.html),
+or download the repository and open `presentation/index.html` in a browser; the
+slides need the `presentation/media/` folder beside them.
 
 | key | action |
 |-----|--------|
@@ -36,5 +50,6 @@ come from Google Fonts; offline, the slides fall back to Georgia and Arial.
 
 ## Sources
 
-The video and the animations are drawn with Manim by `docs/video.py`, whose
-docstring says how to render them; the script comes with pull request #50.
+The video and the animations are drawn with Manim by
+[`docs/video.py`](https://github.com/SimoneConiglio/gemseo-box-subdivision/blob/main/docs/video.py)
+of the code repository, whose docstring says how to render them.
